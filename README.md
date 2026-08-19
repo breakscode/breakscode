@@ -133,7 +133,7 @@ const jhampier = {
   <table width="100%">
     <tr>
       <td width="50%">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=breakscode&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1220&title_color=38bdf8&icon_color=34d399&text_color=ffffff" alt="Jhampier GitHub Stats" />
+        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=breakscode&theme=tokyonight" alt="Jhampier GitHub Stats" />
       </td>
       <td width="50%">
         <img width="100%" src="https://streak-stats.demolab.com/?user=breakscode&theme=tokyonight&hide_border=true&background=0b1220&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8" alt="Jhampier Streak" />
