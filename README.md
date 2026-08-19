@@ -1,12 +1,10 @@
 <div align="center">
-  <!-- Banner principal personalizado -->
-  <img src="portfolio_banner.jpg" width="100%" alt="Jhampier's Portfolio Banner" style="border-radius: 8px;" />
+  <!-- Banner principal personalizado SVG -->
+  <img src="portfolio_banner.svg" width="100%" alt="Jhampier's Portfolio Banner" style="border-radius: 8px;" />
 
   <br/>
   <br/>
 
-  <h1>👋 ¡Hola! Soy Jhampier Juárez Mauricio</h1>
-  
   <a href="https://github.com/breakscode">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer+%C2%B7+Full+Stack+%26+AI+Automation;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+NestJS;Supabase+%C2%B7+PostgreSQL+%C2%B7+n8n+%C2%B7+Gemini+AI;Building+Scalable+Systems+%26+Intelligent+Workflows" alt="Jhampier Typing SVG" />
   </a>
