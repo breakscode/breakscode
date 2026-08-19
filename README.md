@@ -33,12 +33,12 @@
 
 ## 👨‍💻 Sobre Mí
 
-Soy Bachiller en **Ingeniería de Sistemas** especializado en el desarrollo de aplicaciones web full-stack, integraciones orientadas a eventos y automatización de procesos mediante Inteligencia Artificial. Mi enfoque combina una arquitectura de código limpia, rendimiento optimizado y un impacto directo en el negocio.
+Soy Egresado de **Ingeniería de Sistemas — 2026** especializado en el desarrollo de aplicaciones web full-stack, integraciones orientadas a eventos y automatización de procesos mediante Inteligencia Artificial. Mi enfoque combina una arquitectura de código limpia, rendimiento optimizado y un impacto directo en el negocio.
 
 ```typescript
 const jhampier = {
   role: "Software Developer | Full Stack & AI Automation",
-  education: "Systems Engineering Graduate (Ingeniería de Sistemas)",
+  education: "Systems Engineering — Graduate, 2026",
   location: "Peru 🇵🇪",
   coreStack: ["React", "TypeScript", "Node.js", "NestJS", "PostgreSQL", "Supabase"],
   aiAndAutomation: ["Google Gemini API", "n8n Workflows"],
@@ -150,8 +150,10 @@ const jhampier = {
 
 ## 🎓 Formación Académica
 
-- 🎓 **Bachiller en Ingeniería de Sistemas**
-  - **Foco de especialización:** Arquitectura de Software, Bases de Datos Relacionales y NoSQL, POO, Estructuras de Datos y Redes de Computadoras.
+- **Ingeniería de Sistemas** — Universidad César Vallejo
+  - **Egresado · 2026**
+  - **Áreas de formación:** Desarrollo de Software · Full Stack · Arquitectura de Software · Bases de Datos SQL y NoSQL · Inteligencia Artificial · Automatización de Procesos · Análisis y Visualización de Datos · Programación y Estructuras de Datos · Redes de Computadoras · Internet of Things (IoT)
+  - **Metodologías:** Scrum · Agile
 
 <br/>
 
