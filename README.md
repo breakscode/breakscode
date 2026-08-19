@@ -79,7 +79,7 @@ const jhampier = {
 ![n8n](https://img.shields.io/badge/n8n-0b1220?style=flat-square&logo=n8n&logoColor=ff6d5a)
 ![Google Gemini](https://img.shields.io/badge/Gemini_API-0b1220?style=flat-square&logo=google&logoColor=38bdf8)
 ![Node.js](https://img.shields.io/badge/Node.js-0b1220?style=flat-square&logo=nodedotjs&logoColor=34d399)
-![Webhooks](https://img.shields.io/badge/Webhooks-0b1220?style=flat-square&logo=webhooks&logoColor=38bdf8)
+![Webhooks](https://img.shields.io/badge/Webhooks-0b1220?style=flat-square&logoColor=38bdf8)
 ![REST API](https://img.shields.io/badge/REST_API-0b1220?style=flat-square&logoColor=38bdf8)
 
 </td>
@@ -122,12 +122,12 @@ const jhampier = {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=breakscode&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Jhampier GitHub Stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=breakscode&hide_border=true&background=00000000&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&currStreakNum=ffffff&sideNums=38bdf8&sideLabels=8b949e&dates=8b949e" alt="Jhampier Streak" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=breakscode&show_icons=true&theme=tokyonight&hide_border=true" alt="Jhampier GitHub Stats" />
+<img width="48%" src="https://streak-stats.demolab.com/?user=breakscode&theme=tokyonight&hide_border=true&background=00000000&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8" alt="Jhampier Streak" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=breakscode&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img width="97%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=breakscode&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
 
