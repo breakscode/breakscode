@@ -164,7 +164,7 @@ const jhampier = {
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jhampier-ivan-juarez-mauricio-7a01a521b) &nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-Escr%C3%ADbeme-0b1220?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:jham.juarezmauricio.dev@gmail.com) &nbsp;
+[![Gmail](https://img.shields.io/badge/Gmail-Escr%C3%ADbeme-0b1220?style=for-the-badge&logo=gmail&logoColor=38bdf8)](https://mail.google.com/mail/?view=cm&fs=1&to=jham.juarezmauricio.dev@gmail.com) &nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-Seguir-0b1220?style=for-the-badge&logo=github&logoColor=white)](https://github.com/breakscode)
 
 <br/>
