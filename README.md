@@ -15,7 +15,7 @@
   <a href="https://www.linkedin.com/in/jhampier-ivan-juarez-mauricio-7a01a521b" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:jham.juarezmauricio.dev@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jham.juarezmauricio.dev@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/breakscode">
