@@ -6,7 +6,7 @@
   <br/>
 
   <a href="https://github.com/breakscode">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Developer;Full+Stack+%26+AI-Powered+Solutions;Business+Process+Automation;React+%C2%B7+Node.js+%C2%B7+NestJS+%C2%B7+Supabase+%C2%B7+n8n" alt="Jhampier Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer+%C2%B7+Full+Stack+%26+AI+Automation;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+NestJS;Supabase+%C2%B7+PostgreSQL+%C2%B7+n8n+%C2%B7+Gemini+AI;Building+Scalable+Systems+%26+Intelligent+Workflows" alt="Jhampier Typing SVG" />
   </a>
 
   <br/>
@@ -33,7 +33,7 @@
 
 ## 👨‍💻 Sobre Mí
 
-Soy Egresado de **Ingeniería de Sistemas — 2026**. Me desempeño como **Software Developer** enfocado en el desarrollo de aplicaciones Full Stack, soluciones potenciadas por Inteligencia Artificial y la automatización de procesos de negocio. Mi prioridad es construir software estructurado, mantenible y orientado a resolver problemas reales.
+Soy Egresado de **Ingeniería de Sistemas — 2026** especializado en el desarrollo de aplicaciones web full-stack, integraciones orientadas a eventos y automatización de procesos mediante Inteligencia Artificial. Mi enfoque combina una arquitectura de código limpia, rendimiento optimizado y un impacto directo en el negocio.
 
 ```typescript
 const jhampier = {
@@ -43,11 +43,11 @@ const jhampier = {
   coreStack: ["React", "TypeScript", "Node.js", "NestJS", "PostgreSQL", "Supabase"],
   aiAndAutomation: ["Google Gemini API", "n8n Workflows"],
   engineeringFocus: [
-    "Full Stack Applications Development",
-    "AI-Powered Solution Integrations",
-    "Business Process Automation"
+    "Enterprise Inventory & Asset Management Systems",
+    "Intelligent Schedule Coordination & Inquiry Automation",
+    "Relational Database Architecture & RESTful API Design"
   ],
-  philosophy: "Clean architecture, practical business impact, structured code"
+  philosophy: "Clean architecture, practical business impact, zero fluff"
 };
 ```
 
@@ -58,13 +58,13 @@ const jhampier = {
 <table width="100%">
   <tr>
     <td width="50%" valign="top" style="border: 1px solid #1e293b; border-radius: 8px; padding: 16px; background-color: #0b1220;">
-      <h3 align="center">📦 Sistema de Control Patrimonial</h3>
-      <p align="center"><i>Plataforma web de registro e inventario de bienes para el IESTP Juan José Farfán.</i></p>
+      <h3 align="center">📦 Sistema de Gestión de Activos</h3>
+      <p align="center"><i>Plataforma empresarial de seguimiento de recursos e inventario para el IESTP Juan José Farfán.</i></p>
       <hr style="border: 0; height: 1px; background: #38bdf8; margin: 12px 0;" />
       <ul>
-        <li><strong>Problema:</strong> El control manual tradicional de bienes generaba discrepancias y demoras en las auditorías.</li>
-        <li><strong>Solución:</strong> Plataforma con roles de acceso (RBAC), registro histórico del estado de bienes y generación de informes.</li>
-        <li><strong>Integración de IA:</strong> Consultas asistidas por lenguaje natural usando la API de Google Gemini para búsqueda y resumen de información de bienes.</li>
+        <li><strong>Problema:</strong> El control manual tradicional generaba discrepancias y retrasos en las auditorías.</li>
+        <li><strong>Solución:</strong> Sistema en tiempo real con control de accesos basado en roles (RBAC), auditoría de ciclo de vida e informes dinámicos.</li>
+        <li><strong>Integración de IA:</strong> Uso de Google Gemini API para búsquedas inteligentes de inventario y resúmenes de estado.</li>
       </ul>
       <br/>
       <div align="center">
@@ -77,12 +77,12 @@ const jhampier = {
     </td>
     <td width="50%" valign="top" style="border: 1px solid #1e293b; border-radius: 8px; padding: 16px; background-color: #0b1220;">
       <h3 align="center">🤖 Asistente Educativo con IA</h3>
-      <p align="center"><i>Proyecto de Tesis: Motor de atención de consultas y coordinación de citas académicas.</i></p>
+      <p align="center"><i>Proyecto de Tesis: Motor autónomo de atención de consultas y coordinación de agendas.</i></p>
       <hr style="border: 0; height: 1px; background: #38bdf8; margin: 12px 0;" />
       <ul>
-        <li><strong>Problema:</strong> El alto volumen de consultas repetitivas saturaba la atención del personal administrativo.</li>
-        <li><strong>Solución:</strong> Automatización de respuestas y programación de citas usando n8n para estructurar flujos conectados a modelos de lenguaje (LLM).</li>
-        <li><strong>Arquitectura:</strong> Configuración de Webhooks, control de historial de chat y persistencia estructurada en base de datos.</li>
+        <li><strong>Problema:</strong> El alto volumen de consultas rutinarias saturaba la capacidad del personal administrativo.</li>
+        <li><strong>Solución:</strong> Flujos orientados a eventos con n8n acoplados a modelos de lenguaje (LLM) para agendamiento inmediato.</li>
+        <li><strong>Arquitectura:</strong> Webhooks, enrutamiento semántico de prompts, control de contexto y registro estructurado en base de datos.</li>
       </ul>
       <br/>
       <div align="center">
@@ -103,16 +103,16 @@ const jhampier = {
 <table width="100%" style="border: none;">
   <tr>
     <td width="33.3%" valign="top">
-      <h4>💻 Frontend</h4>
-      <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite&theme=dark" alt="Frontend Stack"/>
+      <h4>💻 Frontend & UI</h4>
+      <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite&theme=dark" alt="Frontend Stack"/>
     </td>
     <td width="33.3%" valign="top">
       <h4>⚙️ Backend & BD</h4>
-      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,supabase&theme=dark" alt="Backend & Database Stack"/>
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,postgres,supabase,mysql,sqlite&theme=dark" alt="Backend & Database Stack"/>
     </td>
     <td width="33.3%" valign="top">
-      <h4>🔧 Herramientas & DevOps</h4>
-      <img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" alt="Tools & DevOps"/>
+      <h4>🔧 IA, DevOps & Tools</h4>
+      <img src="https://skillicons.dev/icons?i=git,github,docker,flutter,androidstudio&theme=dark" alt="Tools & Mobile"/>
     </td>
   </tr>
 </table>
@@ -121,7 +121,8 @@ const jhampier = {
 
 <div align="center">
   <img src="https://img.shields.io/badge/Google_Gemini_API-0b1220?style=flat-square&logo=google&logoColor=38bdf8" alt="Google Gemini" /> &nbsp;
-  <img src="https://img.shields.io/badge/n8n_Automation-0b1220?style=flat-square&logo=n8n&logoColor=ff6d5a" alt="n8n" />
+  <img src="https://img.shields.io/badge/n8n_Automation-0b1220?style=flat-square&logo=n8n&logoColor=ff6d5a" alt="n8n" /> &nbsp;
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-0b1220?style=flat-square&logo=microsoftsqlserver&logoColor=red" alt="SQL Server" />
 </div>
 
 <br/>
