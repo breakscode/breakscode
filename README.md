@@ -1,18 +1,87 @@
-<h1 align="center">Hi 👋, I'm Jhampier Juarez mauricio</h1>
-<h3 align="center">Software Developer | Full Stack | AI & Automation</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=breakscode&label=Profile%20views&color=0e75b6&style=flat" alt="breakscode" /> </p>
+  <h1>Jhampier Juárez Mauricio</h1>
+  <p><strong>Software Developer | Full Stack & AI Automation</strong></p>
+  <p>Systems Engineering Graduate focused on building enterprise web applications, robust database architectures, and intelligent workflow automations.</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/jhampier ivan juarez mauricio" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jhampier ivan juarez mauricio" height="30" width="40" /></a>
-</p>
+  <p>
+    <a href="https://www.linkedin.com/in/jhampier-ivan-juarez-mauricio-7a01a521b" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/breakscode" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="mailto:jham.juarezmauricio.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=breakscode&show_icons=true&locale=en&layout=compact" alt="breakscode" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=breakscode&show_icons=true&locale=en" alt="breakscode" /></p>
+### 👨‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=breakscode&" alt="breakscode" /></p>
+Systems Engineering graduate specializing in end-to-end full-stack development and intelligent automation. I design maintainable web applications with modern frontend frameworks, scalable backends, and relational database systems, while leveraging AI APIs and workflow orchestrators to automate complex business processes.
+
+- 🎓 **Background**: Systems Engineering graduate (Peru).
+- 🎯 **Current Focus**: Full-stack web architecture (React, NestJS, Supabase/PostgreSQL) and enterprise AI automation.
+- 💡 **Engineering Approach**: Prioritizing clean architecture, efficient database queries, domain-driven design, and practical business impact.
+
+---
+
+### 🛠 Tech Stack
+
+#### **Frontend**
+`React` · `TypeScript` · `JavaScript (ES6+)` · `Tailwind CSS` · `HTML5 / CSS3` · `Vite`
+
+#### **Backend**
+`Node.js` · `NestJS` · `Prisma ORM`
+
+#### **Databases & Cloud**
+`PostgreSQL` · `Supabase` · `MySQL` · `SQL Server` · `SQLite`
+
+#### **AI & Automation**
+`Google Gemini API` · `n8n Orchestration`
+
+#### **Tools & Mobile**
+`Git` · `GitHub` · `Docker` · `Flutter` · `Android Studio`
+
+---
+
+### 🚀 Featured Projects
+
+#### 1. Institutional Asset & Inventory Management System (`Sistema de Gestión Patrimonial`)
+*Comprehensive enterprise resource and asset tracking platform built for IESTP Juan José Farfán.*
+
+- **Problem & Solution**: Replaced legacy tracking with a real-time inventory management solution capable of auditing, item lifecycle management, and real-time asset analytics.
+- **AI Integration**: Integrated Google Gemini API for intelligent search queries and automated asset status summaries.
+- **Key Features**: Interactive analytics dashboards with Recharts, Role-Based Access Control (RBAC), real-time database synchronization, and automated reporting.
+- **Tech Stack**: `React` · `TypeScript` · `Tailwind CSS` · `Vite` · `Supabase` · `PostgreSQL` · `Gemini AI` · `Recharts`
+
+#### 2. AI-Powered Educational Assistant & Scheduling Engine (`Thesis Project`)
+*Autonomous inquiry handling and agenda management system for educational institutions.*
+
+- **Problem & Solution**: Automated routine administrative inquiries and schedule coordination using workflow automation and LLM-driven conversational logic.
+- **Architecture**: Built event-driven webhooks and workflow pipelines in n8n, orchestrating context-aware responses with Google Gemini API and structured agenda databases.
+- **Key Features**: Natural language query resolution, automated appointment booking, multi-channel handling, and zero-human-touch fallback routines.
+- **Tech Stack**: `n8n` · `Google Gemini API` · `Webhooks` · `Node.js` · `REST API`
+
+---
+
+### 📊 GitHub Activity & Metrics
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=breakscode&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="breakscode GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=breakscode&layout=compact&theme=tokyonight&hide_border=true" alt="breakscode Top Languages" />
+</div>
+
+---
+
+### 🎓 Education & Background
+
+- **Degree in Systems Engineering** (*Ingeniería de Sistemas*)
+- Solid foundation in Software Architecture, Database Systems, Data Structures, Networks, and Object-Oriented Design.
+
+---
+
+### 📫 Connect with Me
+
+- **LinkedIn**: [jhampier-ivan-juarez-mauricio](https://www.linkedin.com/in/jhampier-ivan-juarez-mauricio-7a01a521b)
+- **Email**: [jham.juarezmauricio.dev@gmail.com](mailto:jham.juarezmauricio.dev@gmail.com)
+- **GitHub**: [github.com/breakscode](https://github.com/breakscode)
+- **Portfolio**: *[Portfolio Website - Coming Soon]*
