@@ -25,7 +25,7 @@
   <br/>
   <br/>
 
-  <img src="https://komarev.com/ghpvc/?username=breakscode&color=38bdf8&style=flat-square&label=Profile+Views" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=breakscode&color=38bdf8&style=flat&label=Visitas" alt="Profile views"/>
 
 </div>
 
