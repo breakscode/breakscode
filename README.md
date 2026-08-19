@@ -122,12 +122,12 @@ const jhampier = {
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=breakscode&show_icons=true&theme=tokyonight&hide_border=true" alt="Jhampier GitHub Stats" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=breakscode&theme=tokyonight" alt="Jhampier GitHub Stats" />
 <img width="48%" src="https://streak-stats.demolab.com/?user=breakscode&theme=tokyonight&hide_border=true&background=00000000&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8" alt="Jhampier Streak" />
 
 <br/><br/>
 
-<img width="97%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=breakscode&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=breakscode&bg_color=0b1220&color=38bdf8&line=34d399&point=ffffff&area=true&area_color=38bdf8&hide_border=true&custom_title=GitHub%20Activity%20Graph" alt="Contribution Graph" />
 
 </div>
 
