@@ -1,87 +1,158 @@
 <div align="center">
 
-  <h1>Jhampier Juárez Mauricio</h1>
-  <p><strong>Software Developer | Full Stack & AI Automation</strong></p>
-  <p>Systems Engineering Graduate focused on building enterprise web applications, robust database architectures, and intelligent workflow automations.</p>
+  <h1>Hi, I'm Jhampier Juárez Mauricio 👋</h1>
+  
+  <a href="https://github.com/breakscode">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer+%C2%B7+Full+Stack+%26+AI+Automation;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+NestJS;Supabase+%C2%B7+PostgreSQL+%C2%B7+n8n+%C2%B7+Gemini+AI;Building+Scalable+Systems+%26+Intelligent+Workflows" alt="Jhampier Typing SVG" />
+  </a>
 
-  <p>
-    <a href="https://www.linkedin.com/in/jhampier-ivan-juarez-mauricio-7a01a521b" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/breakscode" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="mailto:jham.juarezmauricio.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  </p>
+  <br/><br/>
+
+  <a href="https://www.linkedin.com/in/jhampier-ivan-juarez-mauricio-7a01a521b" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jham.juarezmauricio.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0b1220?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+  </a>
+  <a href="https://github.com/breakscode">
+    <img src="https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
+  </a>
+
+  <br/><br/>
+
+  <img src="https://komarev.com/ghpvc/?username=breakscode&color=38bdf8&style=flat-square&label=Profile+Views" alt="Profile views"/>
 
 </div>
 
----
+<br/>
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-Systems Engineering graduate specializing in end-to-end full-stack development and intelligent automation. I design maintainable web applications with modern frontend frameworks, scalable backends, and relational database systems, while leveraging AI APIs and workflow orchestrators to automate complex business processes.
+```typescript
+const jhampier = {
+  role: "Software Developer | Full Stack & AI Automation",
+  education: "Systems Engineering Graduate (Ingeniería de Sistemas)",
+  location: "Peru",
+  coreStack: ["React", "TypeScript", "Node.js", "NestJS", "PostgreSQL", "Supabase"],
+  aiAndAutomation: ["Google Gemini API", "n8n Workflows"],
+  engineeringFocus: [
+    "Enterprise Inventory & Asset Management Systems",
+    "Intelligent Schedule Coordination & Inquiry Automation",
+    "Relational Database Architecture & RESTful API Design"
+  ],
+  philosophy: "Clean architecture, practical business impact, zero fluff"
+};
+```
 
-- 🎓 **Background**: Systems Engineering graduate (Peru).
-- 🎯 **Current Focus**: Full-stack web architecture (React, NestJS, Supabase/PostgreSQL) and enterprise AI automation.
-- 💡 **Engineering Approach**: Prioritizing clean architecture, efficient database queries, domain-driven design, and practical business impact.
+<br/>
 
----
+## 🚀 Featured Projects
 
-### 🛠 Tech Stack
+<table>
+<tr>
+<td width="50%" valign="top">
 
-#### **Frontend**
-`React` · `TypeScript` · `JavaScript (ES6+)` · `Tailwind CSS` · `HTML5 / CSS3` · `Vite`
+### 1. Institutional Asset Management System
+*Enterprise resource & inventory tracking platform for IESTP Juan José Farfán.*
 
-#### **Backend**
-`Node.js` · `NestJS` · `Prisma ORM`
+- **Problem**: Legacy manual tracking caused inventory discrepancies and slow audits.
+- **Solution**: Built a real-time asset management system with RBAC, lifecycle auditing, and dynamic reports.
+- **AI Integration**: Embedded Google Gemini API for intelligent inventory search & status summaries.
 
-#### **Databases & Cloud**
-`PostgreSQL` · `Supabase` · `MySQL` · `SQL Server` · `SQLite`
+![React](https://img.shields.io/badge/React-0b1220?style=flat-square&logo=react&logoColor=38bdf8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=38bdf8)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0b1220?style=flat-square&logo=tailwindcss&logoColor=38bdf8)
+![Supabase](https://img.shields.io/badge/Supabase-0b1220?style=flat-square&logo=supabase&logoColor=34d399)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=38bdf8)
+![Gemini AI](https://img.shields.io/badge/Google_Gemini-0b1220?style=flat-square&logo=google&logoColor=38bdf8)
 
-#### **AI & Automation**
-`Google Gemini API` · `n8n Orchestration`
+</td>
+<td width="50%" valign="top">
 
-#### **Tools & Mobile**
-`Git` · `GitHub` · `Docker` · `Flutter` · `Android Studio`
+### 2. AI-Powered Educational Assistant
+*Thesis Project: Autonomous inquiry & agenda scheduling engine for educational institutions.*
 
----
+- **Problem**: High volume of routine inquiries overwhelmed administrative staff.
+- **Solution**: Orchestrated event-driven workflows in n8n connected with LLMs for instant scheduling.
+- **Architecture**: Webhooks, multi-channel handling, contextual prompt routing, and database logging.
 
-### 🚀 Featured Projects
+![n8n](https://img.shields.io/badge/n8n-0b1220?style=flat-square&logo=n8n&logoColor=ff6d5a)
+![Google Gemini](https://img.shields.io/badge/Gemini_API-0b1220?style=flat-square&logo=google&logoColor=38bdf8)
+![Node.js](https://img.shields.io/badge/Node.js-0b1220?style=flat-square&logo=nodedotjs&logoColor=34d399)
+![Webhooks](https://img.shields.io/badge/Webhooks-0b1220?style=flat-square&logo=webhooks&logoColor=38bdf8)
+![REST API](https://img.shields.io/badge/REST_API-0b1220?style=flat-square&logoColor=38bdf8)
 
-#### 1. Institutional Asset & Inventory Management System (`Sistema de Gestión Patrimonial`)
-*Comprehensive enterprise resource and asset tracking platform built for IESTP Juan José Farfán.*
+</td>
+</tr>
+</table>
 
-- **Problem & Solution**: Replaced legacy tracking with a real-time inventory management solution capable of auditing, item lifecycle management, and real-time asset analytics.
-- **AI Integration**: Integrated Google Gemini API for intelligent search queries and automated asset status summaries.
-- **Key Features**: Interactive analytics dashboards with Recharts, Role-Based Access Control (RBAC), real-time database synchronization, and automated reporting.
-- **Tech Stack**: `React` · `TypeScript` · `Tailwind CSS` · `Vite` · `Supabase` · `PostgreSQL` · `Gemini AI` · `Recharts`
+<br/>
 
-#### 2. AI-Powered Educational Assistant & Scheduling Engine (`Thesis Project`)
-*Autonomous inquiry handling and agenda management system for educational institutions.*
-
-- **Problem & Solution**: Automated routine administrative inquiries and schedule coordination using workflow automation and LLM-driven conversational logic.
-- **Architecture**: Built event-driven webhooks and workflow pipelines in n8n, orchestrating context-aware responses with Google Gemini API and structured agenda databases.
-- **Key Features**: Natural language query resolution, automated appointment booking, multi-channel handling, and zero-human-touch fallback routines.
-- **Tech Stack**: `n8n` · `Google Gemini API` · `Webhooks` · `Node.js` · `REST API`
-
----
-
-### 📊 GitHub Activity & Metrics
+## 🛠 Tech Stack
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=breakscode&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="breakscode GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=breakscode&layout=compact&theme=tokyonight&hide_border=true" alt="breakscode Top Languages" />
+
+**Frontend & UI**
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite&theme=dark" alt="Frontend Stack"/>
+
+<br/><br/>
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,postgres,supabase,mysql,sqlite&theme=dark" alt="Backend & Database Stack"/>
+
+<br/><br/>
+
+**AI, Automation & Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,flutter,androidstudio&theme=dark" alt="Tools & Mobile"/>
+
+<br/><br/>
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini_API-0b1220?style=flat-square&logo=google&logoColor=38bdf8)
+![n8n](https://img.shields.io/badge/n8n_Automation-0b1220?style=flat-square&logo=n8n&logoColor=ff6d5a)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-0b1220?style=flat-square&logo=microsoftsqlserver&logoColor=red)
+
 </div>
 
----
+<br/>
 
-### 🎓 Education & Background
+## 📊 GitHub Activity & Metrics
 
-- **Degree in Systems Engineering** (*Ingeniería de Sistemas*)
-- Solid foundation in Software Architecture, Database Systems, Data Structures, Networks, and Object-Oriented Design.
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=breakscode&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Jhampier GitHub Stats" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=breakscode&hide_border=true&background=00000000&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&currStreakNum=ffffff&sideNums=38bdf8&sideLabels=8b949e&dates=8b949e" alt="Jhampier Streak" />
 
-### 📫 Connect with Me
+<br/><br/>
 
-- **LinkedIn**: [jhampier-ivan-juarez-mauricio](https://www.linkedin.com/in/jhampier-ivan-juarez-mauricio-7a01a521b)
-- **Email**: [jham.juarezmauricio.dev@gmail.com](mailto:jham.juarezmauricio.dev@gmail.com)
-- **GitHub**: [github.com/breakscode](https://github.com/breakscode)
-- **Portfolio**: *[Portfolio Website - Coming Soon]*
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=breakscode&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</div>
+
+<br/>
+
+## 🎓 Education & Background
+
+| Degree / Domain | Institution / Focus | Key Knowledge Areas |
+|:---|:---|:---|
+| **Systems Engineering Degree** *(Ingeniería de Sistemas)* | Systems Engineering Graduate | Software Architecture, Relational Databases, OOP, Data Structures, Networks |
+
+<br/>
+
+## 📬 Let's Connect
+
+<div align="center">
+
+Open to full-stack development roles, AI automation projects, and technical collaborations.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jhampier-ivan-juarez-mauricio-7a01a521b)
+[![Gmail](https://img.shields.io/badge/Gmail-Write_Me-0b1220?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:jham.juarezmauricio.dev@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-0b1220?style=for-the-badge&logo=github&logoColor=white)](https://github.com/breakscode)
+
+<br/>
+
+<sub><i>"Building scalable systems with solid engineering and intelligent automation."</i></sub>
+
+</div>
